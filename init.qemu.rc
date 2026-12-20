@@ -1,3 +1,6 @@
+on late-fs
+    mount_all /vendor/etc/fstab.qemu --late
+
 on boot
     setprop ro.harmonia.device qemu
 
